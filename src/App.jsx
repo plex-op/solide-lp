@@ -333,7 +333,15 @@ function App() {
                 <span>SOLIDE / 01</span>
               </div>
               <div className="hero-visual-stage">
-                <MachineIllustration />
+                <video
+                  className="hero-video"
+                  src="/videos/gemini-generated-video-16.mp4"
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  aria-label="Solide stringing machine demonstration"
+                />
               </div>
               <div className="hero-offer">
                 <span className="caption-dot" />
