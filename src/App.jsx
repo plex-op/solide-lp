@@ -545,6 +545,7 @@ function App() {
           </div>
         </section>
 
+        {/* 
         <section className="topbox-section section-pad">
           <div className="wrap topbox-panel">
             <div className="topbox-visual">
@@ -564,6 +565,7 @@ function App() {
             </div>
           </div>
         </section>
+        */}
 
         <section className="buying section-pad" id="how-to-buy">
           <div className="wrap">
