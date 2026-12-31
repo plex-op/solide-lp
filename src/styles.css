@@ -214,7 +214,7 @@ nav a:not(.button):hover { color: #82aaff; }
   .hero-visual-stage .machine-art { max-height: 260px; }
   .price { align-items: flex-start; flex-direction: column; gap: 3px; }
   .button-row { display: grid; grid-template-columns: 1fr 1fr; }
-  .button-row .button-whatsapp { grid-column: span 2; }
+  .button-row .button-whatsapp { grid-column: auto; }
   .trust-items { grid-template-columns: 1fr; }
   .trust-items div, .trust-items div:first-child, .trust-items div:last-child { min-height: 54px; justify-content: flex-start; border-right: 0; border-bottom: 1px solid var(--line); }
   .about-grid, .package-panel, .topbox-panel { grid-template-columns: 1fr; }

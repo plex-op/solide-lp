@@ -312,9 +312,6 @@ function App() {
                 <a className="button" href="#enquiry">
                   Get a Quote
                 </a>
-                <a className="button button-outline" href="#machines">
-                  Book a Demo
-                </a>
                 <a
                   className="button button-whatsapp"
                   href={whatsappHref}
